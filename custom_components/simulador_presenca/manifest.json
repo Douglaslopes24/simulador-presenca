@@ -1,0 +1,22 @@
+{
+  "domain": "simulador_presenca",
+  "name": "Simulador de Presença",
+  "after_dependencies": [
+    "frontend",
+    "media_source",
+    "tts"
+  ],
+  "codeowners": [
+    "@Douglaslopes24"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http"
+  ],
+  "documentation": "https://github.com/Douglaslopes24/simulador-presenca",
+  "integration_type": "helper",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Douglaslopes24/simulador-presenca/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
